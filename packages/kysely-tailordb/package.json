@@ -35,7 +35,7 @@
     "@tsconfig/recommended": "1.0.14",
     "kysely": "0.29.10",
     "tsdown": "0.23.10",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "kysely": ">= 0.24.0 < 1"
