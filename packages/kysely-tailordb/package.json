@@ -31,7 +31,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@tailor-platform/function-types": "workspace:*",
-    "@tailor-platform/sdk": "2.57.0",
+    "@tailor-platform/sdk": "2.58.0",
     "@tsconfig/recommended": "1.0.14",
     "kysely": "0.29.10",
     "tsdown": "0.23.11",
